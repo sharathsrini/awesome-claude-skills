@@ -105,11 +105,16 @@ Skills for working with complex file formats:
   - [superpowers-skills](https://github.com/obra/superpowers-skills) - Community-editable skills repository
   - [Blog: Superpowers](https://blog.fsck.com/2025/10/09/superpowers/) - Author's overview by Jesse Vincent
   - Installation: `/plugin marketplace add obra/superpowers-marketplace`
- 
+
 - **[obra/superpowers-lab](https://github.com/obra/superpowers-lab)** - Experimental skills for `Claude Code Superpowers` (see above)
   - Uses new techniques that are still being refined and tested (i.e. skills here may change over time)
   - [Blog post about its development](https://blog.fsck.com/2025/10/23/naming-claude-plugins/)
   - Install from `superpowers-marketplace` plugin
+
+- **[wshobson/agents](https://github.com/wshobson/agents)** - Comprehensive collection of 47 specialized skills across 14 plugins
+  - Includes Python, JavaScript/TypeScript, Kubernetes, Cloud Infrastructure, CI/CD, Backend Architecture, LLM Applications, Blockchain/Web3, and more
+  - Uses three-tier progressive disclosure architecture for token efficiency
+  - Covers modern development workflows from async patterns to GitOps practices
 
 
 ### Individual Skills
@@ -124,12 +129,17 @@ Skills for working with complex file formats:
 | **[claude-d3js-skill](https://github.com/chrisvoncsefalvay/claude-d3js-skill)** | Visualizations in d3.js | [⏳](https://github.com/travisvn/awesome-claude-skills/discussions/categories/skill-verification) |
 | **[claude-scientific-skills](https://github.com/K-Dense-AI/claude-scientific-skills)** | Comprehensive collection of ready-to-use scientific skills, including working with specialized scientific libraries and databases | [⏳](https://github.com/travisvn/awesome-claude-skills/discussions/categories/skill-verification) |
 | **[web-asset-generator](https://github.com/alonw0/web-asset-generator)** | Generates web assets like favicons, app icons, and social media images | [⏳](https://github.com/travisvn/awesome-claude-skills/discussions/categories/skill-verification) |
+| **[pypict-claude-skill](https://github.com/omkamal/pypict-claude-skill)** | Generates minimal test suites using PICT (Pairwise Independent Combinatorial Testing) for comprehensive coverage with 99%+ test reduction | [⏳](https://github.com/travisvn/awesome-claude-skills/discussions/categories/skill-verification) |
+| **[buildkite-claude-skill](https://github.com/mcncl/buildkite-claude-skill)** | AI assistance for Buildkite CI/CD tasks including pipeline configuration, agent setup, build management, and troubleshooting | [⏳](https://github.com/travisvn/awesome-claude-skills/discussions/categories/skill-verification) |
+| **[csv-data-summarizer-claude-skill](https://github.com/coffeefuelbump/csv-data-summarizer-claude-skill)** | Automatically analyzes CSV files generating summary statistics, detecting missing data, and creating visualizations with Python and pandas | [⏳](https://github.com/travisvn/awesome-claude-skills/discussions/categories/skill-verification) |
+| **[agent-skill-creator](https://github.com/FrancyJGLisboa/agent-skill-creator)** | Meta-skill that teaches Claude Code to autonomously create complete agents with Claude Skills, featuring 6-phase creation methodology | [⏳](https://github.com/travisvn/awesome-claude-skills/discussions/categories/skill-verification) |
 
 _More community skills coming soon! Submit a PR to add your skill._
 
 ### Tools
 
 - **[yusufkaraaslan/Skill_Seekers](https://github.com/yusufkaraaslan/Skill_Seekers)** - Convert documentation websites into Claude Skills
+- **[alirezarezvani/claude-code-skill-factory](https://github.com/alirezarezvani/claude-code-skill-factory)** - Comprehensive open-source toolkit for building and deploying production-ready Claude Skills at scale, featuring interactive guide agents, slash commands, and ready-made skill templates
 
 ## ✏️ Creating Your First Skill
 
